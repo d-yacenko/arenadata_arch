@@ -1,0 +1,229 @@
+Чат
+Вопросы
+
+
+Andrei Chertikhin
+09:58
+Добрый
+
+Наталия Капырина
+09:59
+Добрый день
+
+Andrei Chertikhin
+10:02
++
+
+Сергей Матеров
+10:02
++
+
+Наталия Капырина
+10:02
+Видно, слышно
+
+Дмитрий Тонких
+10:02
+слышно хорошо
+
+Вячеслав Захаров
+10:07
+Добрый день!
+
+Andrei Chertikhin
+10:25
+Примечание: Clickhouse не Yandex
+
+Andrei Chertikhin
+10:38
+Я без микрофона))
+
+Andrei Chertikhin
+10:38
+Клик стал отдельной компанией
+
+Andrei Chertikhin
+10:38
+А у Яндекса сейчас новая игрушка - YDB
+
+Andrei Chertikhin
+10:38
+Продукт - опенсорс
+
+Антон Коваленко
+10:41
+https://reestr.digital.gov.ru/excluded/306704/
+
+Andrei Chertikhin
+10:41
++
+
+Наталия Капырина
+10:41
+Спасибо
+
+Дмитрий Яценко
+10:41
+перерыв до 11:00
+
+Вячеслав Захаров
+11:01
++
+
+Andrei Chertikhin
+11:01
++
+
+Наталия Капырина
+11:01
++
+
+Антон Коваленко
+11:01
++
+
+Andrei Chertikhin
+11:20
+Ужасы нашего городка: кое-где еще 4 стоит
+
+Andrei Chertikhin
+11:20
+Да
+
+Сергей Матеров
+11:31
+Голландский пока
+
+Andrei Chertikhin
+11:37
+На слайд с мониторингом к Графане, Заббиксу и Прометеусу надо добавить Графану
+
+Сергей Матеров
+11:37
+Может Кибану?
+
+Andrei Chertikhin
+11:41
+Вообще MadLib в GP - вполне себе к ML
+
+Andrei Chertikhin
+11:41
+https://s3.amazonaws.com/greenplum.org/wp-content/uploads/2020/05/12170349/Image-Classification-in-Greenplum.pdf
+
+Andrei Chertikhin
+11:42
+И Клик тоже в целом используется для этого тоже
+
+Дмитрий Яценко
+12:00
+Перерыв до 13:00
+
+Andrei Chertikhin
+13:01
+=
+
+Вячеслав Захаров
+13:01
++
+
+Andrei Chertikhin
+13:01
+=
+
+Дмитрий Тонких
+13:08
+тензорфлоу?
+
+Andrei Chertikhin
+13:39
+У Касперского одно из направлений бизнеса - обработка массивов данных с датчиков
+
+Andrei Chertikhin
+13:39
+Это я к тому, что этим сейчас все подряд занимаются (точнее с 2015).
+
+Andrei Chertikhin
+14:08
+Это пока коррекции не придут((
+
+Andrei Chertikhin
+14:32
++
+
+Дмитрий Яценко
+14:32
+Перерыв до 14:50
+
+Andrei Chertikhin
+14:51
++
+
+Наталия Капырина
+14:51
++
+
+Дмитрий Тонких
+14:51
++
+
+Andrei Chertikhin
+15:10
+Это так с Кликом делают, ADB вроде все бекапят
+
+Andrei Chertikhin
+15:20
+ADB Community на Альт вроде ставился ж?
+
+Andrei Chertikhin
+15:20
+В бандле есть скрипты
+
+Антон Коваленко
+15:26
+Актуальная информация тут:
+https://arenadata.tech/products/arenadata-hadoop/
+
+Антон Коваленко
+15:26
+и тут: https://docs.arenadata.io/ru/ADH/current/release-notes/release-notes.html
+
+Антон Коваленко
+15:33
+ADC сделан на основе Openmetadata
+
+Антон Коваленко
+15:35
+Там еще есть под капотом Camunda, great expectations и т.д.
+
+Антон Коваленко
+16:08
++
+
+Andrei Chertikhin
+16:37
+https://habr.com/ru/articles/671836/
+
+Дмитрий Яценко
+16:50
+Arch_presentation
+.pdf
+12 Mb
+
+Andrei Chertikhin
+16:53
+++
+
+Наталия Капырина
+16:54
+Спасибо большое!
+
+Дмитрий Тонких
+16:54
+спасибо!
+
+Andrei Chertikhin
+16:54
+Спасибо, всем хорошего вечера
+
+Ваше сообщение...
+
